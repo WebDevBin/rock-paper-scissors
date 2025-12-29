@@ -19,7 +19,7 @@ function getComputerChoice() {
 
 function getHumanChoice() {
     let choice = prompt("What's your choice?");
-    return choice;
+    return choice.toLowerCase();
 }
 
 // console.log(getHumanChoice());
@@ -30,30 +30,26 @@ let computerScore = 0;
 
 
 function playRound(humanChoice, computerChoice) {
-    humanChoice = humanChoice.toLowerCase();
-
+    
     if (humanChoice == computerChoice) {
         return `Score remains even. Both picked ${humanChoice}`;
     }
 
-    if (humanChoice == "scissors" && computerChoice == "paper") {
+    /*
+    The scissors cut the paper.
+    The paper covers the stone.
+    The stone breaks the scissors.
+    */
+    if (
+        (humanChoice == "scissors" && computerChoice == "paper") ||
+        (humanChoice == "paper" && computerChoice == "rock") ||
+        (humanChoice == "rock" && computerChoice == "scissors")
+    ) {
         humanScore++;
-        return "You win! Scissors beats Paper";
-    } else if (humanChoice == "paper" && computerChoice == "scissors") {
+        return `You win! ${humanChoice} beats ${computerChoice}`;
+    } else {
         computerScore++;
-        return "You lose! Scissors beats Paper";
-    } else if (humanChoice == "paper" && computerChoice == "rock") {
-        humanScore++;
-        return "You win! Paper beats Rock";
-    } else if (humanChoice == "rock" && computerChoice == "paper") {
-        computerScore++;
-        return "You lose! Paper beats Rock";
-    } else if (humanChoice == "rock" && computerChoice == "scissors") {
-        humanScore++;
-        return "You win! Rock beats Scissors";
-    } else if (humanChoice == "scissors" && computerChoice == "rock") {
-        computerScore++;
-        return "You lose! Rock beats Scissors";
+        return `You lose! ${computerChoice} beats ${humanChoice}`;
     }
 }
 
