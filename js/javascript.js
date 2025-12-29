@@ -48,10 +48,20 @@ function playRound(humanChoice, computerChoice) {
 }
 
 
-const humanSelection = getHumanChoice();
-const computerSelection = getComputerChoice();
+// Round 1
+const humanSelection1 = getHumanChoice();
+const computerSelection1 = getComputerChoice();
 
-console.log('Round 1 Selection - Human: "' + humanSelection + '" vs Computer: "' + computerSelection + '"');
-console.log(playRound(humanSelection, computerSelection));
+console.log('Round 1 Selection - Human: "' + humanSelection1 + '" vs Computer: "' + computerSelection1 + '"');
+console.log(playRound(humanSelection1, computerSelection1));
+console.log(`Current Score - Human: ${humanScore}, Computer: ${computerScore}`);
+console.log("------------------------------");
+
+// Round 2
+const humanSelection2 = getHumanChoice();
+const computerSelection2 = getComputerChoice();
+
+console.log('Round 2 Selection - Human: "' + humanSelection2 + '" vs Computer: "' + computerSelection2 + '"');
+console.log(playRound(humanSelection2, computerSelection2));
 console.log(`Current Score - Human: ${humanScore}, Computer: ${computerScore}`);
 console.log("------------------------------");
