@@ -1,1 +1,3 @@
-# rock-paper-scissors
+## About the Project
+
+This is a browser-based Rock Paper Scissors game built to practice core JavaScript logic, DOM manipulation, and event handling as part of [The Odin Project](https://www.theodinproject.com/lessons/foundations-rock-paper-scissors) curriculum. The application features a dynamic interface where players compete against a randomized computer opponent in a "first to five" match, with real-time score updates and winner announcements.
