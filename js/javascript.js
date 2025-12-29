@@ -14,16 +14,10 @@ function getComputerChoice() {
     }
 }
 
-// console.log(getComputerChoice());
-
-
 function getHumanChoice() {
     let choice = prompt("What's your choice?");
     return choice.toLowerCase();
 }
-
-// console.log(getHumanChoice());
-
 
 let humanScore = 0;
 let computerScore = 0;
@@ -53,13 +47,11 @@ function playRound(humanChoice, computerChoice) {
     }
 }
 
+
 const humanSelection = getHumanChoice();
 const computerSelection = getComputerChoice();
 
-console.log("Computer selection:", computerSelection);
-console.log("Human selection:", humanSelection);
-
+console.log('Round 1 Selection - Human: "' + humanSelection + '" vs Computer: "' + computerSelection + '"');
 console.log(playRound(humanSelection, computerSelection));
-
-console.log("Computer Score:", computerScore);
-console.log("Human Score:", humanScore);
+console.log(`Current Score - Human: ${humanScore}, Computer: ${computerScore}`);
+console.log("------------------------------");
